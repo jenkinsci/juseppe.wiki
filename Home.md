@@ -4,6 +4,4 @@ When you write your first custom jenkins plugin for internal purposes, its easil
 
 To avoid such situation you need to setup your own update center to serve private plugins from hpi files.
 
-### Complete Guide
-
-#### [Juseppe guide](https://github.com/yandex-qatools/juseppe/wiki/Complete-Guide-of-own-update-center-using-Juseppe)
+#### [Complete Juseppe Guide](https://github.com/yandex-qatools/juseppe/wiki/Complete-Guide-of-own-update-center-using-Juseppe)
