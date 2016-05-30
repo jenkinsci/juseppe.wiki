@@ -22,7 +22,7 @@ docker run -d --name juseppe -v /var/lib/juseppe/plugins:/juseppe/plugins -p 80:
 
 ## Setup Jenkins
 
-Goto your jenkins and add new site `http://jenkins.company.net/updatesites/_add`. You need to fill **ID** with `juseppe` and **URL** with `http://juseppe.uri/update-center.json`.
+Goto your jenkins and add new site `http://jenkins.company.net/updatesites/`. You need to fill **ID** with `juseppe` and **URL** with `http://juseppe.uri/update-center.json`.
 
 Also you should fill **CA Certificate** (under **Need CA Certificate** checkbox). This certificate can be retrieved with docker command `docker run --rm lanwen/juseppe cert` (as of it built-in to container by default and regenerated every docker image build)
 
